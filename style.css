@@ -1,0 +1,280 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #202122;
+  --link-color: #3366cc;
+  --border-color: #a2a9b1;
+  --light-border: #eaecf0;
+  --box-bg: #f8f9fa;
+  --infobox-header: #cedff2;
+}
+
+body.theme-dark {
+  --bg-color: #101418;
+  --text-color: #eaecf0;
+  --link-color: #6b9eff;
+  --border-color: #54595d;
+  --light-border: #2a2e33;
+  --box-bg: #1a1f24;
+  --infobox-header: #263954;
+}
+
+body.font-small { font-size: 14px; }
+body.font-standard { font-size: 16px; }
+body.font-large { font-size: 18px; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+a { color: var(--link-color); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wiki-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  border-bottom: 1px solid var(--light-border);
+  max-width: 1450px;
+  margin: 0 auto;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.header-left { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.logo-box { display: flex; align-items: center; gap: 10px; }
+
+.site-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border-color);
+}
+
+.logo-text { display: flex; flex-direction: column; line-height: 1.15; }
+.logo-text strong { font-family: Georgia, "Times New Roman", serif; letter-spacing: 1px; font-size: 18px; }
+.logo-text small { font-size: 11px; opacity: 0.85; }
+
+.search-box { display: flex; }
+.search-box input {
+  width: 300px;
+  padding: 6px 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+.search-box button {
+  padding: 6px 14px;
+  border: 1px solid var(--border-color);
+  border-left: none;
+  background: var(--box-bg);
+  color: var(--text-color);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.header-right { display: flex; gap: 16px; font-size: 14px; }
+
+.wiki-container {
+  display: grid;
+  grid-template-columns: 230px 1fr 200px;
+  gap: 24px;
+  max-width: 1380px;
+  margin: 20px auto;
+  padding: 0 24px;
+}
+
+body.width-wide .wiki-container { max-width: 100%; }
+
+.sidebar-left, .sidebar-right {
+  position: sticky;
+  top: 18px;
+  height: fit-content;
+  font-size: 13px;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--light-border);
+  margin-bottom: 10px;
+}
+
+.hide-btn {
+  background: var(--box-bg);
+  border: 1px solid var(--light-border);
+  color: var(--text-color);
+  font-size: 11px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.toc-list { list-style: none; }
+.toc-list li { margin-bottom: 6px; line-height: 1.35; }
+
+.article-title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 4px;
+  gap: 12px;
+}
+
+.article-title-bar h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.tagline { font-size: 13px; margin: 8px 0 16px; opacity: 0.85; }
+
+.infobox {
+  float: right;
+  clear: right;
+  width: 310px;
+  margin: 0 0 18px 22px;
+  border: 1px solid var(--border-color);
+  background: var(--box-bg);
+  font-size: 13px;
+  border-collapse: collapse;
+}
+
+.infobox th, .infobox td {
+  padding: 7px 9px;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 1px solid var(--light-border);
+}
+
+.infobox-title {
+  text-align: center !important;
+  font-size: 17px;
+  padding: 10px;
+  background: var(--infobox-header);
+}
+
+.infobox-image { text-align: center !important; padding: 10px !important; }
+.infobox-image img {
+  width: 100%;
+  max-width: 270px;
+  height: auto;
+  border: 1px solid var(--light-border);
+}
+
+.caption { font-size: 12px; margin-top: 6px; line-height: 1.4; }
+.infobox-header { background: var(--infobox-header); text-align: center !important; font-weight: 700; }
+
+.article-body p { margin-bottom: 13px; text-align: justify; }
+.article-body h2, main > h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: normal;
+  border-bottom: 1px solid var(--border-color);
+  margin: 26px 0 12px;
+  padding-bottom: 3px;
+  clear: both;
+}
+
+.article-body h3 { font-size: 17px; font-weight: 600; margin: 18px 0 8px; }
+.article-body ul, .article-body ol { margin-left: 24px; margin-bottom: 16px; }
+.article-body li { margin-bottom: 7px; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin: 14px 0 24px;
+}
+
+.gallery-card {
+  border: 1px solid var(--border-color);
+  background: var(--box-bg);
+  padding: 8px;
+  text-align: center;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--light-border);
+}
+
+.gallery-card p { font-size: 12px; margin-top: 8px; line-height: 1.4; }
+
+.control-group {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--light-border);
+}
+.control-title { font-weight: 700; margin-bottom: 6px; }
+.control-group label { display: block; margin-bottom: 4px; cursor: pointer; }
+
+.page-footer {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color);
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.img-missing-note {
+  font-size: 12px;
+  color: #b45309;
+  padding: 8px;
+  border: 1px dashed #b45309;
+  margin-top: 6px;
+}
+
+@media (max-width: 960px) {
+  .wiki-container { grid-template-columns: 1fr; }
+  .sidebar-left, .sidebar-right { position: static; }
+  .infobox { float: none; width: 100%; margin: 16px 0; }
+  .search-box input { width: 180px; }
+}
+/* === PASTE AT THE VERY BOTTOM OF style.css === */
+
+/* 1. Tagline line hide */
+#article-tagline,
+.tagline {
+  display: none !important;
+}
+
+/* 2. Fill empty space beside Infobox */
+.main-content {
+  display: block;
+}
+
+#article-sections {
+  display: block;
+}
+
+#article-sections > section:first-child {
+  display: contents;
+}
+
+#article-sections > section:first-child > h2 {
+  margin-top: 0;
+}
+
+#article-sections > section:first-child > p,
+#article-sections > section:first-child > h3 {
+  text-align: justify;
+}
+.infobox {
+  margin-top: 6px;
+}
+#article-sections > section:first-child > h2:first-child {
+  margin-top: 4px;
+}

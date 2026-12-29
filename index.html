@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Arjun Maurya - Arjun Wiki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-light font-standard width-standard">
+  <header class="wiki-header">
+    <div class="header-left">
+      <div class="logo-box">
+        <img id="site-logo" alt="Arjun Wiki Logo" class="site-logo" />
+        <div class="logo-text">
+          <strong>ARJUN WIKI</strong>
+          <small>The Digital Encyclopedia</small>
+        </div>
+      </div>
+      <div class="search-box">
+        <input id="wiki-search-input" type="text" placeholder="Search in article..." />
+        <button id="wiki-search-btn" type="button">Search</button>
+      </div>
+    </div>
+    <div class="header-right">
+      <a href="#sec-1">Biography</a>
+      <a href="#sec-7">Books</a>
+      <a href="#sec-13">References</a>
+    </div>
+  </header>
+
+  <div class="wiki-container">
+    <aside class="sidebar-left">
+      <div class="sidebar-header">
+        <strong>Contents</strong>
+        <button id="toggle-toc" class="hide-btn" type="button">hide</button>
+      </div>
+      <ul id="toc-list" class="toc-list"></ul>
+    </aside>
+
+    <main class="main-content" id="top">
+      <div class="article-title-bar">
+        <h1 id="article-title">Mr. Arjun Maurya</h1>
+        <span class="lang-badge">Arjun Wiki Archive</span>
+      </div>
+      <p class="tagline" id="article-tagline"></p>
+
+      <table class="infobox" id="infobox-table"></table>
+      <div class="article-body" id="article-sections"></div>
+
+      <h2 id="gallery">Photo Gallery</h2>
+      <div class="gallery-grid" id="gallery-grid"></div>
+
+      <div class="page-footer" id="page-footer"></div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="sidebar-header">
+        <strong>Appearance</strong>
+        <button id="toggle-appearance" class="hide-btn" type="button">hide</button>
+      </div>
+      <div id="appearance-controls">
+        <div class="control-group">
+          <div class="control-title">Text</div>
+          <label><input type="radio" name="text-size" value="small" /> Small</label>
+          <label><input type="radio" name="text-size" value="standard" checked /> Standard</label>
+          <label><input type="radio" name="text-size" value="large" /> Large</label>
+        </div>
+        <div class="control-group">
+          <div class="control-title">Width</div>
+          <label><input type="radio" name="page-width" value="standard" checked /> Standard</label>
+          <label><input type="radio" name="page-width" value="wide" /> Wide</label>
+        </div>
+        <div class="control-group">
+          <div class="control-title">Color</div>
+          <label><input type="radio" name="color-theme" value="light" checked /> Light</label>
+          <label><input type="radio" name="color-theme" value="dark" /> Dark</label>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="wiki-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
